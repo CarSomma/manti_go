@@ -1,5 +1,5 @@
 
-import mantigo.mantigo as mtg
+import mantigo.mantigo_game as mtg
 
 
 TEST_LEVEL = """
